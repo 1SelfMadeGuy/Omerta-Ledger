@@ -1,0 +1,6 @@
+{
+  "name": "Omertà & Ledger",
+  "description": "A Crusader Kings 2-inspired Criminal Underworld grand strategy simulator set across the 1920s, 1970s, and 1990s with dynastic loyalty, illicit supply chains, syndicate politics, and real-time stealth heists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

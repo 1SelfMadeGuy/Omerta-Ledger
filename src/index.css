@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #f2ead7;
+    --bg-surface: #faf5e8;
+    --bg-elevated: #e6dac0;
+    --bg-ink: #1c1917;
+    --text-primary: #1c1917;
+    --text-muted: #57534e;
+    --accent-crimson: #8b1e1e;
+    --accent-brass: #9a6e27;
+    --accent-emerald: #235e4a;
+    --border-ink: rgba(28, 25, 23, 0.16);
+  }
+
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    overscroll-behavior-y: contain;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: "Fraunces", Georgia, serif;
+    text-wrap: balance;
+  }
+
+  .font-ledger {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.paper-grain {
+  background-color: #f2ead7;
+  background-image:
+    radial-gradient(rgba(154, 110, 39, 0.06) 1px, transparent 0),
+    radial-gradient(rgba(28, 25, 23, 0.04) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
